@@ -1,0 +1,19 @@
+* text=auto
+
+# Portable text files
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.svg text eol=lf
+
+# Binary assets and data
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.tiff binary

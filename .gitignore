@@ -1,0 +1,9 @@
+# Local OS metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local settings
+.env
+.env.local
